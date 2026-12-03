@@ -220,7 +220,7 @@ export class FrameProcessor implements FrameProcessorInterface {
 
     if (
       this.speaking &&
-      this.speechFrameCount === this.minSpeechFrames &&
+      this.speechFrameCount >= this.minSpeechFrames &&
       !this.speechRealStartFired
     ) {
       this.speechRealStartFired = true
